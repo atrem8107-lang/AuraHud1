@@ -33,5 +33,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: aura-hud-fabric-1.21.4
-          path: build-source/aura_hud/build/libs/aura-hud-1.21.4-1.0.5.jar
+          path: build-source/aura_hud/build/libs/aura-hud-1.21.4-1.0.6.jar
           if-no-files-found: error
